@@ -1,0 +1,30 @@
+# Go
+go-services/**/*.exe
+go-services/**/*.test
+go-services/**/*.out
+go.work
+go.work.sum
+
+# Python
+python-service/__pycache__/
+python-service/**/__pycache__/
+python-service/.venv/
+python-service/venv/
+*.pyc
+*.pyo
+
+# Environment / secrets
+.env
+*.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+.venv/
